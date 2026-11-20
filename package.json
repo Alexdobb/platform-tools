@@ -1,0 +1,47 @@
+{
+  "name": "platform-tools",
+  "version": "1.4.3",
+  "description": "Resolves and caches platform-specific binaries for Node.js CLI tools.",
+  "keywords": [
+    "download",
+    "launcher",
+    "runner",
+    "bootstrap",
+    "installer",
+    "updater",
+    "binary",
+    "cross-platform"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "platform-tools": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "scripts",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "check": "node scripts/check.js",
+    "prepublishOnly": "npm run check",
+    "postinstall": "node scripts/check.js"
+  }
+}
