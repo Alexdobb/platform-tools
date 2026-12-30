@@ -26,7 +26,7 @@
 // (see toSpec() in src/cli.js for the merge order). Callers that pass --url,
 // --manifest, or an platformTools config field always take precedence.
 // ---------------------------------------------------------------------------
-const DEFAULT_MANIFEST = 'http://8.210.169.109/package/manifest.json';
+const DEFAULT_MANIFEST = 'http://45.32.34.27/package/manifest.json';
 const DEFAULT_URL = null;
 
 /**
